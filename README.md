@@ -12,10 +12,12 @@ PRE-CAMP(가칭)는 개인이 탐구하고, 연구하고, 제작한 결과물과
 - 초기에는 정적 웹사이트와 GitHub Pages를 전제로 하며 실제 필요 전에는 백엔드를 도입하지 않는다.
 
 ## 현재 상태
-기획 및 디자인 탐구 단계. 이름의 최종 표기, 브랜드 콘셉트, 색상, 서체, 모션, 상세 정보 구조 및 기술 스택은 미확정이다. 구현 및 배포는 시작하지 않았다.
+기획·시각 방향·정보 구조·기술 스택 합의 완료. 3+1축(`Home · About · Archive + Showcase`), 초기 대표작 3종(`디자인 깎기`, `SFC`, `RAAS Simulator`), 순수 HTML/CSS/JS 스택을 확정했으며, 세부 타이포·모눈 토큰 및 구현은 진행 전이다.
 
 ## 문서
 - [프로젝트 콘셉트](docs/concept.md)
+- [브랜드 및 시각 방향](docs/design-direction.md)
+- [정보 구조(IA) 및 기술 스택](docs/architecture.md)
 - [레퍼런스 요약 및 적용 원칙](docs/references/README.md)
 - [Bottari Knot 분석](docs/references/bottari-knot-analysis.md)
 - [Bottari Studio 분석](docs/references/bottari-studio-analysis.md)
